@@ -8,11 +8,15 @@ import "fmt"
 // Rewrite Add to take two parameters of type Number and return Number.
 // Version your module again (backward-breaking change = v2.0.0).
 
-// TODO: Import "golang.org/x/exp/constraints"
-// TODO: Define Number interface combining constraints.Integer | constraints.Float
-// TODO: Write AddGeneric[T Number](a, b T) T
+// Step 1: Import "golang.org/x/exp/constraints".
+
+// Step 2: Define Number interface combining constraints.Integer | constraints.Float.
+
+// Step 3: Write AddGeneric[T Number](a, b T) T.
 
 func main() {
-	// TODO: Test AddGeneric with int, float64, int64
+	// Step 4: Test AddGeneric with int.
+	// Step 5: Test AddGeneric with float64.
+	// Step 6: Test AddGeneric with int64.
 	fmt.Println("TODO: implement ex3-generic-add-v2")
 }
