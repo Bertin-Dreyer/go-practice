@@ -1,15 +1,15 @@
+// Package main demonstrates importing and using the addmod package.
 package main
 
-import "fmt"
+import (
+	"fmt"
 
-// Exercise 10.1:
-// Create a module with a single function named Add with two int parameters and
-// one int return value. This function adds the two parameters together.
-// Make this version v1.0.0.
+	"github.com/Bertin-Dreyer/go-practice/addmod"
+)
 
-// Step 1: Write Add(a, b int) int that returns a + b.
-
+// main runs a demonstration of addmod.Add with sample values.
 func main() {
-	// Step 2: Test Add with a few values.
-	fmt.Println("TODO: implement ex1-add-module")
+	result := addmod.Add(2, 3)
+
+	fmt.Println("Result is", result)
 }
