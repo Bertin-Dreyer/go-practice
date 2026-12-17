@@ -1,3 +1,4 @@
+// Package main demonstrates int-to-float conversion.
 package main
 
 import "fmt"

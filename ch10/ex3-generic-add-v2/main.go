@@ -1,3 +1,4 @@
+// Package main demonstrates a generic Add function.
 package main
 
 import "fmt"

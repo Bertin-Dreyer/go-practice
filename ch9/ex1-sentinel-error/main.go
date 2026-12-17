@@ -1,3 +1,4 @@
+// Package main demonstrates sentinel errors with errors.Is.
 package main
 
 import (

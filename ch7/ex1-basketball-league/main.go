@@ -1,3 +1,4 @@
+// Package main runs the basketball league example.
 package main
 
 import "fmt"

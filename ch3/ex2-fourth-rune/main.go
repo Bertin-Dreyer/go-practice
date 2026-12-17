@@ -1,3 +1,4 @@
+// Package main demonstrates string indexing by rune.
 package main
 
 import "fmt"

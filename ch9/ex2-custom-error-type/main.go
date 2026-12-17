@@ -1,3 +1,4 @@
+// Package main demonstrates custom error types with errors.As.
 package main
 
 import (

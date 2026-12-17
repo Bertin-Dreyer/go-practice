@@ -1,3 +1,4 @@
+// Package main demonstrates methods on the League type.
 package main
 
 import (

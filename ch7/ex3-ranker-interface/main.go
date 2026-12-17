@@ -1,3 +1,4 @@
+// Package main demonstrates implicit interface satisfaction with Ranker.
 package main
 
 import (

@@ -1,3 +1,4 @@
+// Package main demonstrates a generic Double function.
 package main
 
 import "fmt"

@@ -1,3 +1,4 @@
+// Package main demonstrates the Employee struct.
 package main
 
 import "fmt"

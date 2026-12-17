@@ -1,3 +1,4 @@
+// Package main prints a greeting.
 package main
 
 import "fmt"

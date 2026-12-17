@@ -1,3 +1,4 @@
+// Package main demonstrates a generic Printable interface.
 package main
 
 import "fmt"

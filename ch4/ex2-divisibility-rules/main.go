@@ -1,3 +1,4 @@
+// Package main demonstrates divisibility checks on random numbers.
 package main
 
 import (

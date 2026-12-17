@@ -1,3 +1,4 @@
+// Package main demonstrates untyped constants.
 package main
 
 import "fmt"

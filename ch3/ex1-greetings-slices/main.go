@@ -1,3 +1,4 @@
+// Package main demonstrates slices and subslices.
 package main
 
 import "fmt"

@@ -1,3 +1,4 @@
+// Package main generates random numbers into a slice.
 package main
 
 import (

@@ -1,3 +1,4 @@
+// Package main demonstrates collecting errors with errors.Join.
 package main
 
 import (

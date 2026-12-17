@@ -1,3 +1,4 @@
+// Package main demonstrates variable shadowing.
 package main
 
 import "fmt"

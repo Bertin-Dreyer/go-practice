@@ -1,3 +1,4 @@
+// Package main demonstrates a generic singly linked list.
 package main
 
 import "fmt"
