@@ -1,3 +1,4 @@
+// Package main demonstrates the Valid Anagram problem.
 package main
 
 import (

@@ -1,3 +1,4 @@
+// Package main demonstrates the Contains Duplicate problem.
 package main
 
 import "fmt"

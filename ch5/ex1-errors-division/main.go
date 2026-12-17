@@ -1,3 +1,4 @@
+// Package main demonstrates error handling for division by zero.
 package main
 
 import (

@@ -1,3 +1,4 @@
+// Package main demonstrates closures with the prefixer function.
 package main
 
 import "fmt"

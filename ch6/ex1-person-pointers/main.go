@@ -1,17 +1,13 @@
+// Package main demonstrates value vs pointer semantics with Person.
 package main
 
 import "fmt"
 
-// Exercise 6.1:
-// Create a struct named Person with three fields: FirstName and LastName of
-// type string and Age of type int. Write a function called MakePerson that
-// takes in firstName, lastName, and age and returns a Person. Write a second
-// function MakePersonPointer that takes in firstName, lastName, and age and
-// returns a *Person. Call both from main.
 // Person holds one person's info.
-//   FirstName - first name
-//   LastName  - last name
-//   Age       - age in years
+//
+//	FirstName - first name
+//	LastName  - last name
+//	Age       - age in years
 type Person struct {
 	FirstName string
 	LastName  string

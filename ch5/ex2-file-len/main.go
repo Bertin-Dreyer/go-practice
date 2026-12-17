@@ -1,3 +1,4 @@
+// Package main demonstrates file length reading with proper error handling.
 package main
 
 import (
@@ -25,7 +26,6 @@ import (
 func main() {
 	// Step 1: Call fileLen with a filename.
 	length, err := fileLen("test.txt")
-
 	// Step 2: Check if there was an error.
 	if err != nil {
 		fmt.Println("Error:", err)
@@ -41,13 +41,16 @@ func main() {
 // returns: file size in bytes, or an error if something goes wrong.
 func fileLen(input string) (i int, err error) {
 	// Step 1: Open the file.
+	//nolint:gosec // input comes from user in this exercise; G304 accepted
 	f, err := os.Open(input)
 	if err != nil {
 		return 0, err
 	}
 
 	// Step 2: Guarantee the file is closed when this function returns.
-	defer f.Close()
+	defer func() {
+		_ = f.Close()
+	}()
 
 	// Step 3: Get file information.
 	info, err := f.Stat()

@@ -1,3 +1,4 @@
+// Package main demonstrates finding the first unique character.
 package main
 
 import (

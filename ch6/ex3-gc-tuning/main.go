@@ -1,3 +1,4 @@
+// Package main demonstrates GC tuning with GOGC.
 // Exercise 6.3:
 // Write a program that builds a []Person with 10,000,000 entries. See how long
 // it takes to run. Change the value of GOGC and see how that affects the time.
@@ -42,6 +43,7 @@ func main() {
 	var memStats runtime.MemStats
 	runtime.ReadMemStats(&memStats)
 	fmt.Printf("GC runs: %d\n", memStats.NumGC)
+	fmt.Println(len(people))
 
 	// TO TEST GOGC (run from terminal):
 	//   GOGC=100 go run main.go   (default: GC when heap grows 100%)

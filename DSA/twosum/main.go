@@ -1,3 +1,4 @@
+// Package main demonstrates the TwoSum algorithm.
 package main
 
 import "fmt"
